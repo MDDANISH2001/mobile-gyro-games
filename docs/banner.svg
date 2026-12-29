@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" font-family="'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#120d1f"/>
+      <stop offset="0.55" stop-color="#0b0a14"/>
+      <stop offset="1" stop-color="#1a0f16"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffb05c" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffb05c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff5a7a" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#ff5a7a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#46e0ff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#46e0ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ffd9b0"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d1830"/>
+      <stop offset="1" stop-color="#0f0c1a"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+    </pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="400" fill="url(#bg)"/>
+  <rect width="1280" height="400" fill="url(#grid)"/>
+  <circle cx="1010" cy="170" r="260" fill="url(#glowA)"/>
+  <circle cx="760" cy="360" r="200" fill="url(#glowB)"/>
+  <circle cx="1220" cy="40" r="180" fill="url(#glowC)"/>
+
+  <!-- Left: title -->
+  <g transform="translate(72 0)">
+    <text x="0" y="120" font-size="17" font-weight="700" letter-spacing="5" fill="#ffb05c">YOUR PHONE IS THE CONTROLLER</text>
+    <text x="0" y="200" font-size="74" font-weight="800" fill="url(#title)">Mobile Gyro</text>
+    <text x="0" y="276" font-size="74" font-weight="800" fill="url(#title)">Games</text>
+    <text x="0" y="326" font-size="22" fill="#ffffff" fill-opacity="0.72">Scan a QR · point, swing, spray, tilt · no app to install</text>
+  </g>
+
+  <!-- Right: big screen with four game tiles -->
+  <g transform="translate(820 70)">
+    <rect x="0" y="0" width="380" height="226" rx="16" fill="url(#screen)" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2"/>
+    <!-- knife: target -->
+    <g transform="translate(14 14)">
+      <rect width="170" height="92" rx="10" fill="#2a1a10"/>
+      <circle cx="85" cy="46" r="34" fill="#f4e3c8"/>
+      <circle cx="85" cy="46" r="25" fill="#e5483f"/>
+      <circle cx="85" cy="46" r="15" fill="#f4e3c8"/>
+      <circle cx="85" cy="46" r="6" fill="#e5483f"/>
+      <path d="M118 20 L96 40" stroke="#d9dde6" stroke-width="5" stroke-linecap="round"/>
+      <path d="M124 14 L116 22" stroke="#ffb547" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <!-- slice: fruit + blade trail -->
+    <g transform="translate(196 14)">
+      <rect width="170" height="92" rx="10" fill="#1d0f14"/>
+      <circle cx="62" cy="52" r="20" fill="#3fb950"/>
+      <path d="M62 32 A20 20 0 0 1 62 72" fill="#ff5a7a"/>
+      <circle cx="116" cy="40" r="13" fill="#ffb547"/>
+      <path d="M22 78 Q85 20 150 30" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-opacity="0.9"/>
+      <path d="M22 78 Q85 20 150 30" fill="none" stroke="#ff5a7a" stroke-width="10" stroke-linecap="round" stroke-opacity="0.35" filter="url(#soft)"/>
+    </g>
+    <!-- graffiti: bricks + spray -->
+    <g transform="translate(14 120)">
+      <rect width="170" height="92" rx="10" fill="#4a2018"/>
+      <path d="M0 23H170M0 46H170M0 69H170" stroke="#2a110c" stroke-width="2"/>
+      <path d="M40 0V23M100 0V23M70 23V46M130 23V46M40 46V69M100 46V69M70 69V92M130 69V92" stroke="#2a110c" stroke-width="2"/>
+      <path d="M24 64 C44 20 70 80 92 36 S136 30 148 60" fill="none" stroke="#46e0ff" stroke-width="7" stroke-linecap="round"/>
+      <path d="M24 64 C44 20 70 80 92 36 S136 30 148 60" fill="none" stroke="#46e0ff" stroke-width="16" stroke-linecap="round" stroke-opacity="0.35" filter="url(#soft)"/>
+      <path d="M34 30 C54 60 80 14 104 70" fill="none" stroke="#ff4fd8" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <!-- marble: track + marbles -->
+    <g transform="translate(196 120)">
+      <rect width="170" height="92" rx="10" fill="#bfa9d9"/>
+      <path d="M30 60 C30 22 70 22 85 46 S140 70 140 34" fill="none" stroke="#e2b07a" stroke-width="18" stroke-linecap="round"/>
+      <path d="M30 60 C30 22 70 22 85 46 S140 70 140 34" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="6 6" stroke-opacity="0.8"/>
+      <circle cx="58" cy="30" r="7" fill="#ff5a5a"/>
+      <circle cx="92" cy="50" r="7" fill="#4ea8ff"/>
+      <circle cx="126" cy="54" r="7" fill="#3ddc84"/>
+    </g>
+    <rect x="160" y="226" width="60" height="18" fill="#1b1726"/>
+    <rect x="120" y="244" width="140" height="8" rx="4" fill="#1b1726"/>
+  </g>
+
+  <!-- Phone with motion arcs, beaming at the screen -->
+  <g transform="translate(700 210) rotate(-18)">
+    <rect x="-34" y="-62" width="68" height="124" rx="14" fill="#14111d" stroke="#ffb05c" stroke-width="3"/>
+    <rect x="-26" y="-50" width="52" height="96" rx="6" fill="#ff4d4d"/>
+    <text x="0" y="6" font-size="13" font-weight="800" fill="#1a0b0b" text-anchor="middle">Throw</text>
+    <path d="M-52 -40 A70 70 0 0 1 -52 40" fill="none" stroke="#ffb05c" stroke-width="3" stroke-linecap="round" stroke-opacity="0.7"/>
+    <path d="M-66 -54 A90 90 0 0 1 -66 54" fill="none" stroke="#ffb05c" stroke-width="3" stroke-linecap="round" stroke-opacity="0.4"/>
+    <path d="M52 -40 A70 70 0 0 0 52 40" fill="none" stroke="#ffb05c" stroke-width="3" stroke-linecap="round" stroke-opacity="0.7"/>
+    <path d="M66 -54 A90 90 0 0 0 66 54" fill="none" stroke="#ffb05c" stroke-width="3" stroke-linecap="round" stroke-opacity="0.4"/>
+  </g>
+  <path d="M740 170 Q790 130 840 140" fill="none" stroke="#ffb05c" stroke-width="2.5" stroke-dasharray="4 7" stroke-linecap="round" stroke-opacity="0.8"/>
+</svg>
